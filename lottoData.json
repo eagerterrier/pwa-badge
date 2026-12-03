@@ -1,14 +1,14 @@
 {
     "euromillions": {
-        "next-draw-jackpot-short": "56",
-        "next-draw-date": "01-12-2026",
-        "raw-jackpot-pounds": 56000000,
+        "next-draw-jackpot-short": "109",
+        "next-draw-date": "04-12-2026",
+        "raw-jackpot-pounds": 109000000,
         "phase": "NORMAL"
     },
     "lotto": {
-        "next-draw-jackpot-short": "2",
+        "next-draw-jackpot-short": "3",
         "next-draw-date": "NaN-NaN-NaN",
-        "raw-jackpot-pounds": 2000000,
+        "raw-jackpot-pounds": 3438560,
         "phase": "INITIAL"
     }
 }
