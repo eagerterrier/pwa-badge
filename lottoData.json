@@ -6,9 +6,9 @@
         "phase": "NORMAL"
     },
     "lotto": {
-        "next-draw-jackpot-short": "3",
+        "next-draw-jackpot-short": "4",
         "next-draw-date": "NaN-NaN-NaN",
-        "raw-jackpot-pounds": 3438560,
+        "raw-jackpot-pounds": 4297672.82,
         "phase": "INITIAL"
     }
 }
